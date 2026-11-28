@@ -1,0 +1,769 @@
+{
+  "overall_accuracy_pct": 97.78,
+  "field_stats": {
+    "vendor_name": {
+      "correct": 10,
+      "total": 10
+    },
+    "invoice_number": {
+      "correct": 10,
+      "total": 10
+    },
+    "invoice_date": {
+      "correct": 9,
+      "total": 10
+    },
+    "due_date": {
+      "correct": 9,
+      "total": 10
+    },
+    "currency": {
+      "correct": 10,
+      "total": 10
+    },
+    "subtotal": {
+      "correct": 10,
+      "total": 10
+    },
+    "tax_amount": {
+      "correct": 10,
+      "total": 10
+    },
+    "total_amount": {
+      "correct": 10,
+      "total": 10
+    },
+    "customer_name": {
+      "correct": 10,
+      "total": 10
+    }
+  },
+  "docs": [
+    {
+      "file": "01_clean_standard.pdf",
+      "category": "standard",
+      "mode": "native_text",
+      "provider": "gemini:gemini-3.1-flash-lite",
+      "time_sec": 3.492,
+      "correct_fields": 9,
+      "total_fields": 9,
+      "arithmetic_consistent": true,
+      "expected_arithmetic_ok": true,
+      "missing_or_not_found": [],
+      "ambiguous": [],
+      "warnings": [],
+      "fields": {
+        "vendor_name": {
+          "expected": "Northstar Cloud Services",
+          "actual": "Northstar Cloud Services",
+          "status": "extracted",
+          "match": true
+        },
+        "invoice_number": {
+          "expected": "INV-2026-101",
+          "actual": "INV-2026-101",
+          "status": "extracted",
+          "match": true
+        },
+        "invoice_date": {
+          "expected": "2026-11-01",
+          "actual": "2026-11-01",
+          "status": "extracted",
+          "match": true
+        },
+        "due_date": {
+          "expected": "2026-12-01",
+          "actual": "2026-12-01",
+          "status": "extracted",
+          "match": true
+        },
+        "currency": {
+          "expected": "USD",
+          "actual": "USD",
+          "status": "extracted",
+          "match": true
+        },
+        "subtotal": {
+          "expected": 1500.0,
+          "actual": 1500.0,
+          "status": "extracted",
+          "match": true
+        },
+        "tax_amount": {
+          "expected": 150.0,
+          "actual": 150.0,
+          "status": "extracted",
+          "match": true
+        },
+        "total_amount": {
+          "expected": 1650.0,
+          "actual": 1650.0,
+          "status": "extracted",
+          "match": true
+        },
+        "customer_name": {
+          "expected": "Atlas Retail Corp",
+          "actual": "Atlas Retail Corp",
+          "status": "extracted",
+          "match": true
+        }
+      }
+    },
+    {
+      "file": "02_two_column_eur.pdf",
+      "category": "two_column",
+      "mode": "native_text",
+      "provider": "gemini:gemini-3.1-flash-lite",
+      "time_sec": 2.569,
+      "correct_fields": 9,
+      "total_fields": 9,
+      "arithmetic_consistent": true,
+      "expected_arithmetic_ok": true,
+      "missing_or_not_found": [],
+      "ambiguous": [],
+      "warnings": [],
+      "fields": {
+        "vendor_name": {
+          "expected": "Berlin AI Systems GmbH",
+          "actual": "Berlin AI Systems GmbH",
+          "status": "extracted",
+          "match": true
+        },
+        "invoice_number": {
+          "expected": "DE-8841",
+          "actual": "DE-8841",
+          "status": "extracted",
+          "match": true
+        },
+        "invoice_date": {
+          "expected": "2026-11-05",
+          "actual": "2026-11-05",
+          "status": "extracted",
+          "match": true
+        },
+        "due_date": {
+          "expected": "2026-11-20",
+          "actual": "2026-11-20",
+          "status": "extracted",
+          "match": true
+        },
+        "currency": {
+          "expected": "EUR",
+          "actual": "EUR",
+          "status": "extracted",
+          "match": true
+        },
+        "subtotal": {
+          "expected": 3200.0,
+          "actual": 3200.0,
+          "status": "extracted",
+          "match": true
+        },
+        "tax_amount": {
+          "expected": 608.0,
+          "actual": 608.0,
+          "status": "extracted",
+          "match": true
+        },
+        "total_amount": {
+          "expected": 3808.0,
+          "actual": 3808.0,
+          "status": "extracted",
+          "match": true
+        },
+        "customer_name": {
+          "expected": "Nordic Logistics AB",
+          "actual": "Nordic Logistics AB",
+          "status": "extracted",
+          "match": true
+        }
+      }
+    },
+    {
+      "file": "03_clean_gbp.pdf",
+      "category": "standard",
+      "mode": "native_text",
+      "provider": "gemini:gemini-3.1-flash-lite",
+      "time_sec": 3.12,
+      "correct_fields": 9,
+      "total_fields": 9,
+      "arithmetic_consistent": true,
+      "expected_arithmetic_ok": true,
+      "missing_or_not_found": [],
+      "ambiguous": [],
+      "warnings": [],
+      "fields": {
+        "vendor_name": {
+          "expected": "Thames Data Foundry Ltd",
+          "actual": "Thames Data Foundry Ltd",
+          "status": "extracted",
+          "match": true
+        },
+        "invoice_number": {
+          "expected": "TDF-5509",
+          "actual": "TDF-5509",
+          "status": "extracted",
+          "match": true
+        },
+        "invoice_date": {
+          "expected": "2026-10-22",
+          "actual": "2026-10-22",
+          "status": "extracted",
+          "match": true
+        },
+        "due_date": {
+          "expected": "2026-11-21",
+          "actual": "2026-11-21",
+          "status": "extracted",
+          "match": true
+        },
+        "currency": {
+          "expected": "GBP",
+          "actual": "GBP",
+          "status": "extracted",
+          "match": true
+        },
+        "subtotal": {
+          "expected": 2000.0,
+          "actual": 2000.0,
+          "status": "extracted",
+          "match": true
+        },
+        "tax_amount": {
+          "expected": 400.0,
+          "actual": 400.0,
+          "status": "extracted",
+          "match": true
+        },
+        "total_amount": {
+          "expected": 2400.0,
+          "actual": 2400.0,
+          "status": "extracted",
+          "match": true
+        },
+        "customer_name": {
+          "expected": "Brightline Finance PLC",
+          "actual": "Brightline Finance PLC",
+          "status": "extracted",
+          "match": true
+        }
+      }
+    },
+    {
+      "file": "04_missing_due_and_tax.pdf",
+      "category": "standard",
+      "mode": "native_text",
+      "provider": "gemini:gemini-3.1-flash-lite",
+      "time_sec": 3.08,
+      "correct_fields": 9,
+      "total_fields": 9,
+      "arithmetic_consistent": null,
+      "expected_arithmetic_ok": null,
+      "missing_or_not_found": [
+        "due_date",
+        "tax_amount",
+        "payment_terms"
+      ],
+      "ambiguous": [],
+      "warnings": [],
+      "fields": {
+        "vendor_name": {
+          "expected": "Cairo Tech Supply",
+          "actual": "Cairo Tech Supply",
+          "status": "extracted",
+          "match": true
+        },
+        "invoice_number": {
+          "expected": "CTS-302",
+          "actual": "CTS-302",
+          "status": "extracted",
+          "match": true
+        },
+        "invoice_date": {
+          "expected": "2026-11-10",
+          "actual": "2026-11-10",
+          "status": "extracted",
+          "match": true
+        },
+        "due_date": {
+          "expected": null,
+          "actual": null,
+          "status": "missing",
+          "match": true
+        },
+        "currency": {
+          "expected": "EGP",
+          "actual": "EGP",
+          "status": "extracted",
+          "match": true
+        },
+        "subtotal": {
+          "expected": 10000.0,
+          "actual": 10000.0,
+          "status": "extracted",
+          "match": true
+        },
+        "tax_amount": {
+          "expected": null,
+          "actual": null,
+          "status": "missing",
+          "match": true
+        },
+        "total_amount": {
+          "expected": 10000.0,
+          "actual": 10000.0,
+          "status": "extracted",
+          "match": true
+        },
+        "customer_name": {
+          "expected": "Nile Health Clinic",
+          "actual": "Nile Health Clinic",
+          "status": "extracted",
+          "match": true
+        }
+      }
+    },
+    {
+      "file": "05_ambiguous_date_and_mismatch.pdf",
+      "category": "standard",
+      "mode": "native_text",
+      "provider": "gemini:gemini-3.1-flash-lite",
+      "time_sec": 3.89,
+      "correct_fields": 7,
+      "total_fields": 9,
+      "arithmetic_consistent": false,
+      "expected_arithmetic_ok": false,
+      "missing_or_not_found": [],
+      "ambiguous": [
+        "total_amount"
+      ],
+      "warnings": [
+        "Arithmetic mismatch: subtotal (1000.0) + tax (100.0) = 1100.0, but total_amount is 1250.0."
+      ],
+      "fields": {
+        "vendor_name": {
+          "expected": "Apex Hardware Co",
+          "actual": "Apex Hardware Co",
+          "status": "extracted",
+          "match": true
+        },
+        "invoice_number": {
+          "expected": "AH-774",
+          "actual": "AH-774",
+          "status": "extracted",
+          "match": true
+        },
+        "invoice_date": {
+          "expected": "03/04/2026",
+          "actual": "2026-03-04",
+          "status": "extracted",
+          "match": false
+        },
+        "due_date": {
+          "expected": null,
+          "actual": null,
+          "status": "extracted",
+          "match": false
+        },
+        "currency": {
+          "expected": "USD",
+          "actual": "USD",
+          "status": "extracted",
+          "match": true
+        },
+        "subtotal": {
+          "expected": 1000.0,
+          "actual": 1000.0,
+          "status": "extracted",
+          "match": true
+        },
+        "tax_amount": {
+          "expected": 100.0,
+          "actual": 100.0,
+          "status": "extracted",
+          "match": true
+        },
+        "total_amount": {
+          "expected": 1250.0,
+          "actual": 1250.0,
+          "status": "ambiguous",
+          "match": true
+        },
+        "customer_name": {
+          "expected": "Horizon Studio",
+          "actual": "Horizon Studio",
+          "status": "extracted",
+          "match": true
+        }
+      }
+    },
+    {
+      "file": "06_two_column_zero_tax.pdf",
+      "category": "two_column",
+      "mode": "native_text",
+      "provider": "gemini:gemini-3.1-flash-lite",
+      "time_sec": 3.578,
+      "correct_fields": 9,
+      "total_fields": 9,
+      "arithmetic_consistent": true,
+      "expected_arithmetic_ok": true,
+      "missing_or_not_found": [],
+      "ambiguous": [],
+      "warnings": [],
+      "fields": {
+        "vendor_name": {
+          "expected": "Summit Consulting LLC",
+          "actual": "Summit Consulting LLC",
+          "status": "extracted",
+          "match": true
+        },
+        "invoice_number": {
+          "expected": "SC-9102",
+          "actual": "SC-9102",
+          "status": "extracted",
+          "match": true
+        },
+        "invoice_date": {
+          "expected": "2026-11-12",
+          "actual": "2026-11-12",
+          "status": "extracted",
+          "match": true
+        },
+        "due_date": {
+          "expected": "2026-12-12",
+          "actual": "2026-12-12",
+          "status": "extracted",
+          "match": true
+        },
+        "currency": {
+          "expected": "USD",
+          "actual": "USD",
+          "status": "extracted",
+          "match": true
+        },
+        "subtotal": {
+          "expected": 4500.0,
+          "actual": 4500.0,
+          "status": "extracted",
+          "match": true
+        },
+        "tax_amount": {
+          "expected": 0.0,
+          "actual": 0.0,
+          "status": "extracted",
+          "match": true
+        },
+        "total_amount": {
+          "expected": 4500.0,
+          "actual": 4500.0,
+          "status": "extracted",
+          "match": true
+        },
+        "customer_name": {
+          "expected": "GreenGrid Energy",
+          "actual": "GreenGrid Energy",
+          "status": "extracted",
+          "match": true
+        }
+      }
+    },
+    {
+      "file": "07_multi_item_standard.pdf",
+      "category": "standard",
+      "mode": "native_text",
+      "provider": "gemini:gemini-3.1-flash-lite",
+      "time_sec": 3.507,
+      "correct_fields": 9,
+      "total_fields": 9,
+      "arithmetic_consistent": true,
+      "expected_arithmetic_ok": true,
+      "missing_or_not_found": [],
+      "ambiguous": [],
+      "warnings": [],
+      "fields": {
+        "vendor_name": {
+          "expected": "Vertex Security Labs",
+          "actual": "Vertex Security Labs",
+          "status": "extracted",
+          "match": true
+        },
+        "invoice_number": {
+          "expected": "VSL-2026-44",
+          "actual": "VSL-2026-44",
+          "status": "extracted",
+          "match": true
+        },
+        "invoice_date": {
+          "expected": "2026-09-30",
+          "actual": "2026-09-30",
+          "status": "extracted",
+          "match": true
+        },
+        "due_date": {
+          "expected": "2026-10-30",
+          "actual": "2026-10-30",
+          "status": "extracted",
+          "match": true
+        },
+        "currency": {
+          "expected": "USD",
+          "actual": "USD",
+          "status": "extracted",
+          "match": true
+        },
+        "subtotal": {
+          "expected": 4500.0,
+          "actual": 4500.0,
+          "status": "extracted",
+          "match": true
+        },
+        "tax_amount": {
+          "expected": 450.0,
+          "actual": 450.0,
+          "status": "extracted",
+          "match": true
+        },
+        "total_amount": {
+          "expected": 4950.0,
+          "actual": 4950.0,
+          "status": "extracted",
+          "match": true
+        },
+        "customer_name": {
+          "expected": "Meridian Bank",
+          "actual": "Meridian Bank",
+          "status": "extracted",
+          "match": true
+        }
+      }
+    },
+    {
+      "file": "08_two_column_no_terms.pdf",
+      "category": "two_column",
+      "mode": "native_text",
+      "provider": "gemini:gemini-3.1-flash-lite",
+      "time_sec": 3.796,
+      "correct_fields": 9,
+      "total_fields": 9,
+      "arithmetic_consistent": true,
+      "expected_arithmetic_ok": true,
+      "missing_or_not_found": [
+        "payment_terms"
+      ],
+      "ambiguous": [],
+      "warnings": [],
+      "fields": {
+        "vendor_name": {
+          "expected": "Solstice Creative Tech",
+          "actual": "Solstice Creative Tech",
+          "status": "extracted",
+          "match": true
+        },
+        "invoice_number": {
+          "expected": "SCT-118",
+          "actual": "SCT-118",
+          "status": "extracted",
+          "match": true
+        },
+        "invoice_date": {
+          "expected": "2026-11-15",
+          "actual": "2026-11-15",
+          "status": "extracted",
+          "match": true
+        },
+        "due_date": {
+          "expected": "2026-12-15",
+          "actual": "2026-12-15",
+          "status": "extracted",
+          "match": true
+        },
+        "currency": {
+          "expected": "CAD",
+          "actual": "CAD",
+          "status": "extracted",
+          "match": true
+        },
+        "subtotal": {
+          "expected": 800.0,
+          "actual": 800.0,
+          "status": "extracted",
+          "match": true
+        },
+        "tax_amount": {
+          "expected": 104.0,
+          "actual": 104.0,
+          "status": "extracted",
+          "match": true
+        },
+        "total_amount": {
+          "expected": 904.0,
+          "actual": 904.0,
+          "status": "extracted",
+          "match": true
+        },
+        "customer_name": {
+          "expected": "Maple Analytics",
+          "actual": "Maple Analytics",
+          "status": "extracted",
+          "match": true
+        }
+      }
+    },
+    {
+      "file": "09_minimal_receipt_layout.pdf",
+      "category": "standard",
+      "mode": "native_text",
+      "provider": "gemini:gemini-3.1-flash-lite",
+      "time_sec": 3.327,
+      "correct_fields": 9,
+      "total_fields": 9,
+      "arithmetic_consistent": true,
+      "expected_arithmetic_ok": true,
+      "missing_or_not_found": [],
+      "ambiguous": [],
+      "warnings": [],
+      "fields": {
+        "vendor_name": {
+          "expected": "QuickHost Infrastructure",
+          "actual": "QuickHost Infrastructure",
+          "status": "extracted",
+          "match": true
+        },
+        "invoice_number": {
+          "expected": "QH-9910",
+          "actual": "QH-9910",
+          "status": "extracted",
+          "match": true
+        },
+        "invoice_date": {
+          "expected": "2026-11-20",
+          "actual": "2026-11-20",
+          "status": "extracted",
+          "match": true
+        },
+        "due_date": {
+          "expected": "2026-11-27",
+          "actual": "2026-11-27",
+          "status": "extracted",
+          "match": true
+        },
+        "currency": {
+          "expected": "USD",
+          "actual": "USD",
+          "status": "extracted",
+          "match": true
+        },
+        "subtotal": {
+          "expected": 150.0,
+          "actual": 150.0,
+          "status": "extracted",
+          "match": true
+        },
+        "tax_amount": {
+          "expected": 15.0,
+          "actual": 15.0,
+          "status": "extracted",
+          "match": true
+        },
+        "total_amount": {
+          "expected": 165.0,
+          "actual": 165.0,
+          "status": "extracted",
+          "match": true
+        },
+        "customer_name": {
+          "expected": "Aspirant Demo Team",
+          "actual": "Aspirant Demo Team",
+          "status": "extracted",
+          "match": true
+        }
+      }
+    },
+    {
+      "file": "10_scanned_image_invoice.pdf",
+      "category": "scanned_image",
+      "mode": "multimodal_ocr_fallback",
+      "provider": "gemini:gemini-3.1-flash-lite",
+      "time_sec": 4.82,
+      "correct_fields": 9,
+      "total_fields": 9,
+      "arithmetic_consistent": true,
+      "expected_arithmetic_ok": true,
+      "missing_or_not_found": [],
+      "ambiguous": [],
+      "warnings": [
+        "Document used 'multimodal_ocr_fallback' because native text was sparse (<40 chars/page); verify OCR fields carefully."
+      ],
+      "fields": {
+        "vendor_name": {
+          "expected": "SCAN-TECH LABS INC.",
+          "actual": "SCAN-TECH LABS INC.",
+          "status": "extracted",
+          "match": true
+        },
+        "invoice_number": {
+          "expected": "INV-SCAN-904",
+          "actual": "INV-SCAN-904",
+          "status": "extracted",
+          "match": true
+        },
+        "invoice_date": {
+          "expected": "2026-10-18",
+          "actual": "2026-10-18",
+          "status": "extracted",
+          "match": true
+        },
+        "due_date": {
+          "expected": "2026-11-18",
+          "actual": "2026-11-18",
+          "status": "extracted",
+          "match": true
+        },
+        "currency": {
+          "expected": "USD",
+          "actual": "USD",
+          "status": "extracted",
+          "match": true
+        },
+        "subtotal": {
+          "expected": 900.0,
+          "actual": 900.0,
+          "status": "extracted",
+          "match": true
+        },
+        "tax_amount": {
+          "expected": 90.0,
+          "actual": 90.0,
+          "status": "extracted",
+          "match": true
+        },
+        "total_amount": {
+          "expected": 990.0,
+          "actual": 990.0,
+          "status": "extracted",
+          "match": true
+        },
+        "customer_name": {
+          "expected": "Delta Robotics Ltd",
+          "actual": "Delta Robotics Ltd",
+          "status": "extracted",
+          "match": true
+        }
+      }
+    }
+  ],
+  "invalid_checks": [
+    {
+      "file": "11_corrupted.pdf",
+      "rejected": true,
+      "http": 422,
+      "code": "CORRUPTED_PDF"
+    },
+    {
+      "file": "12_not_a_pdf.txt",
+      "rejected": true,
+      "http": 415,
+      "code": "UNSUPPORTED_MEDIA_TYPE"
+    }
+  ]
+}

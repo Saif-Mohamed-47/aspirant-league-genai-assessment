@@ -1,0 +1,300 @@
+[
+  {
+    "filename": "01_clear_meeting.wav",
+    "status": "success",
+    "quality_status": "clear",
+    "metrics": {
+      "audio_duration_sec": 48.126,
+      "validation_time_sec": 0.116,
+      "transcription_time_sec": 17.989,
+      "extraction_time_sec": 19.382,
+      "total_time_sec": 37.489,
+      "realtime_factor": 0.779,
+      "asr_model": "faster-whisper-base.en (int8)",
+      "llm_provider_used": "gemini:gemini-3.1-flash-lite",
+      "chunks_processed": 1
+    },
+    "warnings": [],
+    "segments_count": 9,
+    "transcript_preview": "Good morning everyone, let us start our Tuesday engineering sink. First, Sarah reported that the checkout latency spiked to 850 milliseconds yesterday after the cash update. We decided to roll back the reedys TTL change to 300 seconds immediately. Action item for Omar, please add",
+    "structured_notes": {
+      "concise_summary": "The engineering team addressed a checkout latency spike caused by a recent cache update and decided to roll back a Redis TTL change. Additionally, the mobile team announced a delay for the V2.4 release, moving the date from December 2 to December 5.",
+      "important_concepts": [
+        "Checkout latency",
+        "Redis TTL",
+        "Grafana alerts",
+        "Mobile release schedule",
+        "Database migration"
+      ],
+      "key_points": [
+        "Checkout latency spiked to 850ms following a cache update.",
+        "Redis TTL change was rolled back to 300 seconds.",
+        "Mobile V2.4 release is rescheduled to December 5.",
+        "The status of the staging database migration script testing remains unconfirmed."
+      ],
+      "decisions": [
+        {
+          "decision": "Roll back Redis TTL change to 300 seconds",
+          "context": "Checkout latency spiked to 850ms after a cache update.",
+          "timestamp": "[00:11 - 00:19]"
+        }
+      ],
+      "action_items": [
+        {
+          "task": "Add AP-95 latency alert in Grafana",
+          "owner": "Omar",
+          "due_hint": "Thursday afternoon",
+          "timestamp": "[00:19 - 00:26]"
+        },
+        {
+          "task": "Update release notes and notify customer support",
+          "owner": "Maya",
+          "due_hint": "Before Friday",
+          "timestamp": "[00:34 - 00:40]"
+        }
+      ],
+      "follow_up_questions": [
+        "Has the staging database migration script been tested on the latest snapshot?"
+      ],
+      "uncertainty_warnings": []
+    }
+  },
+  {
+    "filename": "02_noisy_meeting.mp3",
+    "status": "success",
+    "quality_status": "clear",
+    "metrics": {
+      "audio_duration_sec": 48.126,
+      "validation_time_sec": 0.111,
+      "transcription_time_sec": 4.937,
+      "extraction_time_sec": 3.157,
+      "total_time_sec": 8.206,
+      "realtime_factor": 0.1705,
+      "asr_model": "faster-whisper-base.en (int8)",
+      "llm_provider_used": "gemini:gemini-3.1-flash-lite",
+      "chunks_processed": 1
+    },
+    "warnings": [],
+    "segments_count": 9,
+    "transcript_preview": "Good morning everyone. Let us start our Tuesday engineering sink. First, Sarah reported that the checkout latency spiked to 850 milliseconds yesterday after the cash update. We decided to roll back the reedys TTL change to 300 seconds immediately. Action item for Omar. Please add",
+    "structured_notes": {
+      "concise_summary": "The engineering team addressed a checkout latency spike caused by a recent cache update and adjusted the mobile V2.4 release schedule. Decisions were made to roll back a Redis TTL change, and specific tasks were assigned to improve monitoring and communication.",
+      "important_concepts": [
+        "Checkout latency",
+        "Redis TTL",
+        "Grafana alerts",
+        "Mobile release schedule",
+        "Database migration"
+      ],
+      "key_points": [
+        "Checkout latency spiked to 850ms following a cache update.",
+        "The Redis TTL change was rolled back to 300 seconds.",
+        "The mobile V2.4 release is delayed from December 2 to December 5.",
+        "A question was raised regarding the testing status of the staging database migration script."
+      ],
+      "decisions": [
+        {
+          "decision": "Roll back the Redis TTL change to 300 seconds.",
+          "context": "Checkout latency spiked to 850ms after a cache update.",
+          "timestamp": "[00:12 - 00:19]"
+        }
+      ],
+      "action_items": [
+        {
+          "task": "Add AP-95 latency alert in Grafana.",
+          "owner": "Omar",
+          "due_hint": "Thursday afternoon",
+          "timestamp": "[00:19 - 00:26]"
+        },
+        {
+          "task": "Update release notes and notify customer support regarding the mobile V2.4 release delay.",
+          "owner": "Maya",
+          "due_hint": "Before Friday",
+          "timestamp": "[00:34 - 00:40]"
+        }
+      ],
+      "follow_up_questions": [
+        "Has the staging database migration script been tested on the latest snapshot?"
+      ],
+      "uncertainty_warnings": []
+    }
+  },
+  {
+    "filename": "03_unclear_muffled.wav",
+    "status": "success",
+    "quality_status": "low_speech_or_noisy",
+    "metrics": {
+      "audio_duration_sec": 48.126,
+      "validation_time_sec": 0.088,
+      "transcription_time_sec": 5.183,
+      "extraction_time_sec": 3.654,
+      "total_time_sec": 8.927,
+      "realtime_factor": 0.1855,
+      "asr_model": "faster-whisper-base.en (int8)",
+      "llm_provider_used": "gemini:gemini-3.1-flash-lite",
+      "chunks_processed": 1
+    },
+    "warnings": [
+      "Degraded transcription confidence detected in 12/15 segments due to noise or unclear speech."
+    ],
+    "segments_count": 15,
+    "transcript_preview": "with more than everyone. Let us start our Tuesday and dinnering day. First, here are a report that could set out agencies twice to 850 milliseconds yesterday after the task update. We decided to roll back the region CTL-C in 300 seconds immediately. Back to the island for Omar. T",
+    "structured_notes": {
+      "concise_summary": "The meeting covered a recent technical rollback and upcoming release schedules. The team addressed a latency issue following a task update and confirmed the ECP-4 release date. A question was raised regarding the testing status of database migration scripts.",
+      "important_concepts": [
+        "System latency",
+        "Rollback procedure",
+        "ECP-4 release",
+        "Database migration"
+      ],
+      "key_points": [
+        "Agencies experienced 850ms latency following a task update.",
+        "Region CTL-C was rolled back within 300 seconds.",
+        "The ECP-4 release is scheduled for December 6th (or December 2nd).",
+        "Action items include updating release notes and notifying support providers."
+      ],
+      "decisions": [
+        {
+          "decision": "Roll back region CTL-C",
+          "context": "Response to latency issues following a task update.",
+          "timestamp": "[00:13 - 00:19]"
+        }
+      ],
+      "action_items": [
+        {
+          "task": "Update release notes",
+          "owner": null,
+          "due_hint": null,
+          "timestamp": "[00:32 - 00:39]"
+        },
+        {
+          "task": "Notify customers and support providers",
+          "owner": null,
+          "due_hint": null,
+          "timestamp": "[00:32 - 00:39]"
+        }
+      ],
+      "follow_up_questions": [
+        "Have the database migration scripts been tested on the latest NASDAQ?"
+      ],
+      "uncertainty_warnings": [
+        "Audio quality is low, making some transcriptions ambiguous (e.g., 'dinnering day', 'island for Omar', 'three at 18, 95').",
+        "The release date for ECP-4 is stated as both December 6th and December 2nd.",
+        "The term 'NASDAQ' in the final question may be a transcription error for a technical environment name.",
+        "Transcript had low-confidence segments; verify extracted figures and names against the audio."
+      ]
+    }
+  },
+  {
+    "filename": "04_silent_audio.wav",
+    "status": "success",
+    "quality_status": "silent_or_unintelligible",
+    "metrics": {
+      "audio_duration_sec": 5.0,
+      "validation_time_sec": 0.127,
+      "transcription_time_sec": 0.219,
+      "extraction_time_sec": 0.0,
+      "total_time_sec": 0.348,
+      "realtime_factor": 0.0696,
+      "asr_model": "faster-whisper-base.en (int8)",
+      "llm_provider_used": "none:abstained",
+      "chunks_processed": 0
+    },
+    "warnings": [
+      "No intelligible speech detected (audio may be silent, purely noise, or unintelligible)."
+    ],
+    "segments_count": 0,
+    "transcript_preview": "",
+    "structured_notes": {
+      "concise_summary": "No intelligible speech was detected in the recording.",
+      "important_concepts": [],
+      "key_points": [],
+      "decisions": [],
+      "action_items": [],
+      "follow_up_questions": [],
+      "uncertainty_warnings": [
+        "Transcript is empty or unintelligible; skipping LLM hallucination risk."
+      ]
+    }
+  },
+  {
+    "filename": "05_corrupted_file.mp3",
+    "status": "rejected_cleanly",
+    "http_status": 415,
+    "error_code": "UNSUPPORTED_MEDIA_TYPE",
+    "error_message": "Unsupported or corrupted audio header for extension '.mp3'. Only valid WAV and MP3 files are accepted."
+  },
+  {
+    "filename": "06_benchmark_2min.mp3",
+    "status": "success",
+    "quality_status": "clear",
+    "metrics": {
+      "audio_duration_sec": 122.0,
+      "validation_time_sec": 0.149,
+      "transcription_time_sec": 10.834,
+      "extraction_time_sec": 33.378,
+      "total_time_sec": 44.362,
+      "realtime_factor": 0.3636,
+      "asr_model": "faster-whisper-base.en (int8)",
+      "llm_provider_used": "gemini:gemini-3.1-flash-lite",
+      "chunks_processed": 1
+    },
+    "warnings": [],
+    "segments_count": 25,
+    "transcript_preview": "Welcome to the quarterly AI platform architecture review. Today we are evaluating our document ingestion and real-time speech pipelines before next month's enterprise pilot. Let us begin with reliability metrics from last week's load test. Daniel presented the ingestion benchmark",
+    "structured_notes": {
+      "concise_summary": "The quarterly AI platform architecture review focused on optimizing document ingestion and speech transcription pipelines ahead of an upcoming enterprise pilot. Key improvements include moving OCR tasks to background queues and implementing stricter schema validation for LLM extractions. Security protocols were reinforced regarding data deletion, and performance testing for concurrency was scheduled.",
+      "important_concepts": [
+        "Document ingestion pipeline",
+        "OCR synchronous processing",
+        "LLM schema validation",
+        "Faster Whisper quantization",
+        "Voice Activity Detection",
+        "PII data security"
+      ],
+      "key_points": [
+        "Scanned invoice OCR processing time was reduced by moving tasks to a dedicated background worker queue with a 30-second timeout.",
+        "LLM extraction accuracy issues (6% failure rate) will be addressed by enforcing pedantic field-level status flags.",
+        "Faster Whisper with Int-8 quantization and VAD improved transcription speed by 48%.",
+        "Standardized on 'base.n' model for English meetings with a 120-second fallback timeout.",
+        "Raw uploaded files must be deleted immediately post-processing to ensure compliance."
+      ],
+      "decisions": [
+        {
+          "decision": "Move OCR jobs to a dedicated background worker queue with a 30-second timeout.",
+          "context": "Scanned invoices were taking 4.2 seconds due to synchronous processing on the API worker thread.",
+          "timestamp": "[00:31 - 00:40]"
+        },
+        {
+          "decision": "Standardize on base.n model for English meetings with a 120-second fallback timeout.",
+          "context": "Optimization of the audio intelligence service.",
+          "timestamp": "[01:15 - 01:23]"
+        }
+      ],
+      "action_items": [
+        {
+          "task": "Enforce pedantic field-level status flags so missing values return null with an explicit not-found status.",
+          "owner": "Daniel",
+          "due_hint": null,
+          "timestamp": "[00:52 - 01:03]"
+        },
+        {
+          "task": "Audit FastAPI middleware logs to verify zero PII leaks.",
+          "owner": "Nadia",
+          "due_hint": "Monday",
+          "timestamp": "[01:32 - 01:41]"
+        },
+        {
+          "task": "Run a 10-user concurrency test and share latency percentiles.",
+          "owner": "Kareem",
+          "due_hint": "Friday",
+          "timestamp": "[01:52 - 01:59]"
+        }
+      ],
+      "follow_up_questions": [
+        "Can the retry back-off mechanism handle upstream 503 bursts without blocking concurrent users?"
+      ],
+      "uncertainty_warnings": []
+    }
+  }
+]

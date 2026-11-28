@@ -1,0 +1,19 @@
+# Environments & secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Generated runtime artifacts / large binaries
+*.log
+ps2-audio-intelligence/samples/*.wav
+ps2-audio-intelligence/samples/*.mp3
+ps2-audio-intelligence/samples/corrupted*
+!ps2-audio-intelligence/samples/.gitkeep
